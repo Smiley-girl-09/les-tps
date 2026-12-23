@@ -1,0 +1,20 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Remerciements}{1}{}%
+\contentsline {chapter}{Résumé}{2}{}%
+\contentsline {chapter}{\numberline {1}Introduction générale}{4}{}%
+\contentsline {section}{\numberline {1.1}Contexte général}{4}{}%
+\contentsline {section}{\numberline {1.2}Présentation du module}{4}{}%
+\contentsline {section}{\numberline {1.3}Objectifs des travaux pratiques}{4}{}%
+\contentsline {section}{\numberline {1.4}Organisation du rapport}{5}{}%
+\contentsline {chapter}{\numberline {2}TD0 : Les instructions séquentielles}{6}{}%
+\contentsline {chapter}{\numberline {3}TD1 : Variables, entrées/sorties et opérations}{8}{}%
+\contentsline {chapter}{\numberline {4}TP2 : Programmation en langage Python}{15}{}%
+\contentsline {chapter}{\numberline {5}TP3 : Boucles, nombres et chaînes de caractères}{22}{}%
+\contentsline {chapter}{\numberline {6}TP4 : Boucles Imbriquées}{28}{}%
+\contentsline {chapter}{\numberline {7}TP5 : Structures de données et chaînes de caractères}{31}{}%
+\contentsline {section}{\numberline {7.1}Les listes}{31}{}%
+\contentsline {section}{\numberline {7.2}Les tuples}{33}{}%
+\contentsline {section}{\numberline {7.3}Les ensembles}{35}{}%
+\contentsline {section}{\numberline {7.4}Les dictionnaires}{37}{}%
+\contentsline {section}{\numberline {7.5}Les chaînes de caractères}{40}{}%
+\contentsline {chapter}{\numberline {8}Conclusion générale}{44}{}%

@@ -1,0 +1,1426 @@
+\documentclass[12pt,a4paper]{report}
+
+% 1. Packages
+% ==============================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{setspace}
+
+\usepackage{graphicx} % permet d'insérer les images avec \includegraphics.
+\usepackage{float} % permet de forcer la position des images avec l'option [H].
+
+
+
+
+
+
+% 2. Mise en page
+% ==============================
+
+\geometry{
+    a4paper,
+    margin=2.5cm
+}
+
+\onehalfspacing
+
+% Couleur institutionnelle
+\definecolor{entaBlue}{RGB}{35,55,90}
+
+% 2.1 Commande pour garder chaque exercice sur une même page
+\newcommand{\exoSamePage}[5]{%
+    \begin{samepage}
+        \noindent\textbf{#1}\par
+        #2\par
+        \if\relax\detokenize{#5}\relax
+            % Appels sans contenu d'image : #3=EX, #4=REX
+            \label{#3}
+            \label{#4}
+        \else
+            % Appels avec contenu d'image : #3=contenu, #4=EX, #5=REX
+            #3%
+            \label{#4}
+            \label{#5}
+        \fi
+        \par
+    \end{samepage}%
+    \vspace{0.3cm}%
+}
+
+% Alias utilisé pour les sous-exercices du TD5.
+\newcommand{\subexoSamePage}[5]{%
+    \exoSamePage{#1}{#2}{#3}{#4}{#5}%
+}
+
+% 3. Début du document
+% ==============================
+
+\begin{document}
+
+% Page de garde
+\IfFileExists{page de garde.tex}{\input{page de garde}}{}
+% Remerciements
+\IfFileExists{remerciements.tex}{\input{remerciements}}{}
+
+% Résumé
+\IfFileExists{resume.tex}{\input{resume}}{}
+
+% Sommaire
+\tableofcontents
+\newpage
+
+% Introduction
+\IfFileExists{introduction.tex}{\input{introduction}}{}
+
+% ===============*** chapitre TD0 ***==============
+\chapter{TD0 : Les instructions séquentielles}
+
+Le concept de ce TD est la programmation séquentielle (modèle Entrée → Traitement → Sortie) appliquée à des calculs scientifiques simples: saisir des données (input + conversion de type), effectuer des opérations arithmétiques avec gestion des priorités et des constantes (division flottante pour la concentration, somme pondérée pour la masse molaire, ratio normalisé pour le pourcentage de GC), puis exploiter la division euclidienne '//' et 'symbole de pourcentage'; pour convertir des minutes en heures et minutes, avant d'afficher le résultat avec 'print'.
+
+
+\exoSamePage{Exercice 1 : Calcul de la concentration d'ADN}
+{Écrire un algorithme qui : 1) Demande à l'utilisateur de saisir la quantité d'ADN (en nanogrammes) et le volume de solution (en microlitres). 2) Calcule la concentration : $C = \frac{\text{Quantité}}{\text{Volume}}$. 3) Affiche le résultat en ($\text{ng}/\mu\text{L}$).}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex01.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex01.png}%
+    }
+     \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD0_EX1}{TD0_REX1}
+
+
+\exoSamePage{Exercice 2 : Masse molaire d'une séquence d'ADN}
+{Une séquence d'ADN est composée de nucléotides : A (adénine), T (thymine), G (guanine), C (cytosine). Masses : $A = 313\text{ g/mol}$, $T = 304\text{ g/mol}$, $G = 329\text{ g/mol}$, $C = 289\text{ g/mol}$. Écrire un algorithme qui demande le nombre de bases A, T, G et C, calcule $\text{Masse} = (A \times 313) + (T \times 304) + (G \times 329) + (C \times 289)$ et affiche le résultat.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex02.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex02.png}%
+}
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+    \end{center}
+}
+{TD0_EX2}{TD0_REX2}
+\exoSamePage{Exercice 3 : Calcul du pourcentage de GC}
+{Dans une séquence d'ADN, le taux de GC est calculé par : $\text{GC\%} = \frac{(G + C)}{(A + T + G + C)} \times 100$. Écrire un algorithme qui lit les nombres de A, T, G et C, calcule le pourcentage de GC et affiche sa valeur.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex03.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex03.png}%
+}
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD0_EX3}{TD0_REX3}
+
+\exoSamePage{Exercice 4 : Conversion du temps d'une expérience}
+{Un biologiste saisit la durée d'une expérience en minutes. Écrire un algorithme qui convertit cette durée en heures et minutes (par exemple 135 minutes = 2 heures et 15 minutes).}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex04.png}%
+    \hfill }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex04.png}%
+}
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD0_EX4}{TD0_REX4}
+
+% ==================== 1 : TP1 ====================
+\chapter{TD1 : Variables, entrées/sorties et opérations}
+
+L'objectif de ce TD est la maîtrise du cycle de base en programmation: afficher des messages, déclarer et copier(répéter) des variables, lire des textes ou des nombres au clavier, échanger deux valeurs (permutation), appliquer des opérateurs arithmétiques (+, -, *, /) et traduire des besoins courants en formules.
+
+\exoSamePage{Exercice 1 : Affichage}
+{Écrire un Algorithme qui affiche le message suivant : \og Bienvenue à L'ENTA LAAYOUNE \fg{}.}
+{TP1_EX1}{TP1_REX1}{}
+\exoSamePage{Exercice 2 : Variable}
+{Créer une variable contenant votre âge, puis afficher sa valeur.}
+{TP1_EX2}{TP1_REX2}{}
+\exoSamePage{Exercice 3 : Affectation}
+{Créer une variable a contenant une valeur entière. Affecter ensuite la valeur de a à une variable b. Afficher la valeur de b.}
+{TP1_EX3}{TP1_REX3}{}
+\exoSamePage{Exercice 4 : Lecture d'un entier}
+{Écrire un Algorithme qui demande à l'utilisateur de saisir un nombre entier, puis affiche le nombre saisi.}
+{TP1_EX4}{TP1_REX4}{}
+\exoSamePage{Exercice 5 : Lecture d'une chaîne de caractères}
+{Demander à l'utilisateur de saisir sa ville de résidence. Afficher ensuite le message : \og Vous habitez à : ... \fg{} où ... représente la ville saisie.}
+{TP1_EX5}{TP1_REX5}{}
+\exoSamePage{Exercice 6 : Informations personnelles}
+{Demander à l'utilisateur de saisir : son prénom, son nom, et son âge. Afficher ensuite une phrase récapitulative sous la forme : \og Je m'appelle Prénom Nom et j'ai Âge ans. \fg{}.}
+{TP1_EX6}{TP1_REX6}{}
+\exoSamePage{Exercice 7 : Permutation de deux variables}
+{Lire deux variables a et b au clavier. Permuter leurs valeurs. Afficher ensuite les nouvelles valeurs de a et de b (exemple : a = 10, b = 25 devient a = 25, b = 10).}
+{TP1_EX7}{TP1_REX7}{}
+\exoSamePage{Exercice 8 : Opérations arithmétiques}
+{Lire deux nombres entiers x et y. Calculer et afficher : la somme de x et y, la différence de x et y, le produit de x et y, le quotient de x par y, et le reste de la division entière de x par y.}
+{TP1_EX8}{TP1_REX8}{}
+\exoSamePage{Exercice 9 : Conversion de distance}
+{Demander à l'utilisateur de saisir une distance exprimée en kilomètres. Convertir cette distance en mètres. Afficher le résultat (Rappel : $1\text{ km} = 1000\text{ m}$).}
+{TP1_EX9}{TP1_REX9}{}
+\exoSamePage{Exercice 10 : Conversion de température}
+{Demander à l'utilisateur de saisir une température exprimée en degrés Celsius. Convertir cette température en degrés Fahrenheit en utilisant : $\text{Fahrenheit} = \frac{9}{5} \times \text{Celsius} + 32$. Afficher la température obtenue.}
+{TP1_EX10}{TP1_REX10}{}
+\exoSamePage{Exercice 11 : Rectangle}
+{Demander à l'utilisateur de saisir la longueur d'un rectangle et la largeur du rectangle. Calculer puis afficher l'aire du rectangle et le périmètre du rectangle.}
+{TP1_EX11}{TP1_REX11}{}
+\exoSamePage{Exercice 12 : Calcul d'une moyenne}
+{Demander à l'utilisateur de saisir quatre nombres. Calculer puis afficher leur moyenne. Le résultat doit pouvoir être un nombre décimal.}
+{TP1_EX12}{TP1_REX12}{}
+\exoSamePage{Exercice 13 : Calcul du prix à payer}
+{Un client achète plusieurs unités d'un produit. Demander la quantité achetée et le prix unitaire. Calculer le prix total, appliquer une réduction de 15\%, puis afficher le prix total avant réduction, le montant de la réduction et le prix final à payer.}
+{TP1_EX13}{TP1_REX13}{}
+\exoSamePage{Exercice 14 : Conversion de monnaie}
+{Demander à l'utilisateur un montant en dirhams marocains (MAD) et le taux de conversion MAD $\to$ EUR. Convertir le montant en euros. Afficher le résultat.}
+{TP1_EX14}{TP1_REX14}{}
+{
+\begin{center}
+    \textbf{Code (5 photos) :}\\[0.2cm]
+    \includegraphics[width=0.75\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td01-page01.png}\\[0.2cm]
+    \includegraphics[width=0.75\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td01-page02.png}\\[0.2cm]
+    \includegraphics[width=0.75\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td01-page03.png}\\[0.2cm]
+    \includegraphics[width=0.75\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td01-page04.png}\\[0.2cm]
+    \includegraphics[width=0.75\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td01-page05.png}
+
+    \vspace{0.4cm}
+
+    \textbf{Résultats du terminal (2 photos) :}\\[0.2cm]
+    \includegraphics[width=0.75\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td01-page01.png}\\[0.2cm]
+    \includegraphics[width=0.75\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td01-page02.png}
+\end{center}
+}
+
+% ==================== 2 : TP2 ====================
+\chapter{TP2 : Programmation en langage Python}
+
+Ce TP02 met un point sur la programmation conditionnelle (structures alternatives if, elif, else) et l'évaluation d'expressions booléennes (opérateurs de comparaison et opérateurs logiques and, or, not), sans boucles.
+
+Contrairement aux TDs précédents purement séquentiels, le programme doit ici prendre des décisions selon les données saisies ou les cas mathématiques rencontrés.
+
+\exoSamePage{Exercice 1 : Carré ou rectangle}
+{Créer un programme Python permettant de lire la longueur et la largeur d'un rectangle, puis de déterminer s'il s'agit d'un carré ou d'un rectangle non carré.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex01.png}%
+   }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex01.png}%
+}
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX1}{TP2_REX1}
+
+\exoSamePage{Exercice 2 : Pair ou impair}
+{Créer un programme Python permettant de lire un entier et d'afficher \og Pair \fg{} s'il est pair, sinon \og Impair \fg{}.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex02.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex02.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX2}{TP2_REX2}
+
+\exoSamePage{Exercice 3 : Valeur absolue}
+{Créer un programme Python permettant de lire un nombre entier X et d'afficher sa valeur absolue sans utiliser la fonction \texttt{abs()}.}
+{
+\begin{center}
+     \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex03.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX3}{TP2_REX3}
+
+\exoSamePage{Exercice 4 : Personne majeure}
+{Créer un programme Python permettant de lire l'âge d'une personne et d'afficher \og Personne majeure \fg{} si son âge est supérieur ou égal à 18 ans.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex04.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex04.png}%
+}
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX4}{TP2_REX4}
+
+\exoSamePage{Exercice 5 : Intervalle de notes}
+{Créer un programme Python permettant de lire une note numérique et de vérifier si elle appartient à l'intervalle $[0, 20]$, puis d'afficher un message approprié.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex05.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex05.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX5}{TP2_REX5}
+
+\exoSamePage{Exercice 6 : Divisibilité}
+{Créer un programme Python permettant de lire deux entiers strictement positifs A et B, puis de déterminer si A est divisible par B.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex06.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex06.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX6}{TP2_REX6}
+
+\exoSamePage{Exercice 7 : Personne la plus âgée}
+{Créer un programme Python permettant de lire les noms et les âges de trois personnes, puis d'afficher le nom de la personne la plus âgée.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex07.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex07.png}%
+}
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX7}{TP2_REX7}
+
+\exoSamePage{Exercice 8 : Plus grand de quatre entiers}
+{Créer un programme Python permettant de lire quatre entiers et d'afficher le plus grand. Utiliser uniquement deux variables pour stocker les valeurs lues et effectuer la comparaison.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex08.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp02-ex08.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX8}{TP2_REX8}
+
+\exoSamePage{Exercice 9 : Type de caractère}
+{Créer un programme Python permettant de lire un caractère et de déterminer s'il s'agit d'une lettre majuscule, d'une lettre minuscule ou d'un autre caractère. Dans ce dernier cas, afficher \og Autre caractère \fg{}.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex09.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex09.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX9}{TP2_REX9}
+
+\exoSamePage{Exercice 10 : Voyelle ou consonne}
+{Créer un programme Python permettant de lire une lettre de l'alphabet et d'indiquer s'il s'agit d'une voyelle ou d'une consonne. On supposera que l'utilisateur saisit une seule lettre.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+    \includegraphics[width=0.6\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex10.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex10.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX10}{TP2_REX10}
+
+\exoSamePage{Exercice 11 : Jour de la semaine}
+{Créer un programme Python permettant de lire un entier compris entre 0 et 6 et d'afficher le jour correspondant, en considérant que 0 représente dimanche. Afficher un message d'erreur si la valeur est en dehors de cet intervalle.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp02-ex11.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp02-ex11.png}%
+        }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP2_EX11}{TP2_REX11}
+
+\exoSamePage{Exercice 12 : Équation du second degré}
+{Créer un programme Python permettant de résoudre dans $\mathbb{R}$ l'équation $ax^2 + bx + c = 0$. Traiter les cas où $a = 0$ ou le discriminant est positif, nul ou négatif.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp02-ex12.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp02-ex12.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}    
+\end{center}
+}
+{TP2_EX12}{TP2_REX12}
+
+% ==================== 3 : TP3 ====================
+\chapter{TP3 : Boucles, nombres et chaînes de caractères}
+
+Cette Série d'exercices n° 3 est la programmation itérative (boucles for et while, y compris les boucles imbriquées) combinée à la validation d'entrée, à l'accumulation de résultats et au parcours de chaînes de caractères.
+
+\exoSamePage{Exercice 1 : Somme d'une série}
+{Lire un entier naturel N, puis calculer et afficher la somme des N premiers termes de la série : $S = 1 + 1/2 + 1/3 + \dots + 1/N$. Vérifier que N est strictement positif.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex01.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex01.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX1}{TP3_REX1}
+
+\exoSamePage{Exercice 2 : Puissance par multiplications successives}
+{Lire deux entiers naturels X et N, puis calculer $X^N$ en utilisant uniquement des multiplications successives. Ne pas utiliser l'opérateur \texttt{**}.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex02.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex02.png}%
+}
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX2}{TP3_REX2}
+
+\exoSamePage{Exercice 3 : Nombre de chiffres}
+{Lire un entier et afficher le nombre de chiffres qui le composent. Le programme doit également fonctionner pour 0.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex03.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX3}{TP3_REX3}
+
+\exoSamePage{Exercice 4 : Nombre parfait}
+{Lire un entier positif et déterminer s'il est parfait (égal à la somme de ses diviseurs positifs strictement inférieurs à lui). Exemple : $28 = 1 + 2 + 4 + 7 + 14$.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex04.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex04.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX4}{TP3_REX4}
+
+\exoSamePage{Exercice 5 : Table de multiplication}
+{Lire un entier N et afficher sa table de multiplication de 1 à 10, sous la forme $N \times i = \text{résultat}$.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex05.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex05.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX5}{TP3_REX5}
+
+\exoSamePage{Exercice 6 : Inverser une chaîne}
+{Lire une chaîne de caractères, puis afficher cette chaîne dans l'ordre inverse en utilisant une boucle.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex06.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex06.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX6}{TP3_REX6}
+
+\exoSamePage{Exercice 7 : Conversion en majuscules}
+{Lire une chaîne et construire une nouvelle chaîne dans laquelle toutes les lettres sont en majuscules. Utiliser une boucle et la méthode \texttt{upper()} caractère par caractère.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex07.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex07.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX7}{TP3_REX7}
+
+\exoSamePage{Exercice 8 : Fréquence d'un caractère}
+{Lire une chaîne et un caractère, puis compter et afficher le nombre d'occurrences de ce caractère dans la chaîne.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex08.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex08.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX8}{TP3_REX8}
+
+\exoSamePage{Exercice 9 : Palindrome}
+{Lire une chaîne et déterminer si elle se lit de la même façon de gauche à droite et de droite à gauche. Ignorer les espaces et les différences entre majuscules et minuscules. Exemple : \og Radar \fg{} est un palindrome.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex09.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex09.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX9}{TP3_REX9}
+
+\exoSamePage{Exercice 10 : Nombre fort (Strong number)}
+{Lire un entier positif et vérifier s'il est égal à la somme des factorielles de ses chiffres. Exemple : $145 = 1! + 4! + 5! = 145$. Calculer les factorielles à l'aide d'une boucle.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex10.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+    \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex10.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX10}{TP3_REX10}
+
+\exoSamePage{Exercice 11 : Triangle d'astérisques}
+{Lire un entier positif H et afficher un triangle de H lignes (exemple pour $H = 5$ : 1 à 5 astérisques).}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex11.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex11.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX11}{TP3_REX11}
+
+\exoSamePage{Exercice 12 : Nombres premiers}
+{Lire un entier N et afficher tous les nombres premiers compris entre 2 et N. Utiliser des boucles imbriquées pour tester les diviseurs de chaque nombre.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex12.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex12.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX12}{TP3_REX12}
+
+\exoSamePage{Exercice 13 : Caractères uniques}
+{Lire une chaîne et afficher ses caractères distincts, chacun une seule fois, en conservant leur ordre de première apparition. Exemple : \og programmation \fg{} donne \og programin \fg{}.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp03-ex13.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp03-ex13.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TP3_EX13}{TP3_REX13}
+
+% ==================== 4 : TD4 (BOUCLES IMBRIQUEES) ====================
+\chapter{TP4 : Boucles Imbriquées}
+
+L'idée général de ce TP est la maîtrise des boucles imbriquées (une boucle externe qui contrôle un parcours global ou un espace de recherche, et une boucle interne qui effectue une vérification, un calcul ou une comparaison détaillée pour chaque élément).
+
+\exoSamePage{Exercice 1 : Nombres parfaits}
+{Un nombre parfait est égal à la somme de ses diviseurs (exemple : $6 = 1 + 2 + 3$). Écrire un programme qui demande un entier positif et détermine s'il est parfait, puis un programme qui affiche tous les nombres parfaits entre 1 et N.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp_lesboucles-ex01.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp_lesboucles-ex01.png}
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD4_EX1}{TD4_REX1}
+
+\exoSamePage{Exercice 2 : Table de multiplication}
+{Écrire un programme qui affiche la table de multiplication de 1 à 5 sous forme de grille alignée. Chaque ligne i et colonne j doit afficher le produit $i \times j$.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp_lesboucles-ex02.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp_lesboucles-ex02.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD4_EX2}{TD4_REX2}
+
+\exoSamePage{Exercice 3 : Compression de caractères (Run-Length Encoding)}
+{Écrire un programme qui compresse une chaîne de caractères en remplaçant les suites de caractères identiques par le caractère suivi de son nombre d'apparitions (exemple : \texttt{"aaabbccdddde"} $\to$ \texttt{"a3b2c1d4e1"}).}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp_lesboucles-ex03.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp_lesboucles-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD4_EX3}{TD4_REX3}
+
+\exoSamePage{Exercice 4 : Recherche de sous-chaîne (Pattern Matching)}
+{Parcourir une chaîne principale et une sous-chaîne caractère par caractère à l'aide d'indices imbriqués, sans utiliser \texttt{in}. Vérifier si \texttt{"thon"} est présent dans \texttt{"PYTHONIQUE"} et afficher s'il est trouvé et à quel endroit.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp_lesboucles-ex04.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp_lesboucles-ex04.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD4_EX4}{TD4_REX4}
+
+\exoSamePage{Exercice 5 : Nombres d'Armstrong}
+{Les nombres d'Armstrong sont égaux à la somme de leurs chiffres élevés à la puissance du nombre total de chiffres (exemple : $153 = 1^3 + 5^3 + 3^3$). Vérifier si un entier positif est un nombre d'Armstrong, puis afficher tous ceux entre 1 et N.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tp_lesboucles-ex05.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/tp_lesboucles-ex05.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD4_EX5}{TD4_REX5}
+
+% ==================== 5 : TD5 (STRUCTURES DE DONNEES & CHAINES) ====================
+\chapter{TP5 : Structures de données et chaînes de caractères}
+
+Le concept central de ce TP 04 est la manipulation des structures de données natives en Python (listes, tuples, ensembles, dictionnaires et chaînes de caractères) pour organiser, filtrer, transformer et analyser des données, ici dans un contexte biomédical.
+
+Plutôt que de se limiter à des calculs sur des variables isolées, l'enjeu est de choisir la bonne collection selon ses propriétés (ordre, mutabilité, unicité, accès par clé) et d'utiliser ses méthodes ou parcours adaptés.
+
+\section{Les listes}
+
+Cette partie s'ouvre sur la collection ordonnée et mutable — indexation, ajout/modification/suppression, tri, copie, filtrage et agrégats (moyenne, min, max, fusion).
+
+\subexoSamePage{Exercice 1 : Gestion des températures}
+{À partir de \texttt{temperatures = [36.8, 37.1, 37.5, 38.2, 37.9, 37.4]}, afficher la liste, le premier et dernier élément, le 3e élément, ajouter 37.2, modifier le 2e en 37.0, supprimer 38.2, afficher le nombre d'éléments, la moyenne, le max et le min, puis les températures $> 37.5$ °C.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/leslistes-ex01.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/leslistes-ex01.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5-LIST-EX1}{TD5-LIST-REX1}
+
+\subexoSamePage{Exercice 2 : Gestion des mesures cardiaques}
+{À partir de \texttt{frequences = [72, 75, 80, 78, 85, 90, 76, 82]}, afficher toutes les fréquences, ajouter une mesure, trier croissant puis décroissant, compter les valeurs égales à 80, vérifier si 90 existe, créer une liste des fréquences $> 80$ et calculer la moyenne.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/leslistes-ex02.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/leslistes-ex02.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_LIST_EX2}{TD5_LIST_REX2}
+
+\subexoSamePage{Exercice 3 : Gestion des équipements biomédicaux}
+{À partir de \texttt{equip = ["ECG", "IRM", "Scanner", "Échographe", "Moniteur multiparamétrique"]}, afficher la liste, ajouter \texttt{"Défibrillateur"}, supprimer \texttt{"Scanner"}, vérifier si \texttt{"ECG"} existe, afficher les équipements de plus de 8 caractères, afficher le total, copier la liste et afficher les deux listes.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/leslistes-ex03.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/leslistes-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_LIST_EX3}{TD5_LIST_REX3}
+
+\subexoSamePage{Exercice 4 : Analyse de plusieurs mesures}
+{À partir de \texttt{patient\_A} et \texttt{patient\_B}, fusionner les deux listes, calculer la moyenne commune, trouver le maximum et le minimum, afficher les mesures supérieures à 37.5, et créer une nouvelle liste triée par ordre croissant.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/leslistes-ex04.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/leslistes-ex04.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5-LIST-EX4}{TD5-LIST-REX4}
+
+\section{Les tuples}
+
+Son concept se base sur collection ordonnée et immuable — décomposition (unpacking), affectation multiple, concaténation et constat d'erreur lors d'une tentative de modification.
+
+\subexoSamePage{Exercice 1 : Informations d'un patient}
+{À partir de \texttt{patient = ("P001", "Ahmed", 25, 1.75, 70.5)}, afficher le tuple complet, l'identifiant, le nom, l'âge, la taille et le poids, le nombre d'éléments, vérifier si \texttt{"Ahmed"} existe, et tenter de modifier l'âge pour observer l'immutabilité.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tuples ex01.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lestuples-ex01.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_TUPLE_EX1}{TD5_TUPLE_REX1}
+
+\subexoSamePage{Exercice 2 : Décomposition des données}
+{À partir de \texttt{resultat = ("ECG001", "Patient A", 78, "Normal")}, décomposer le tuple en quatre variables, afficher chacune séparément, échanger deux variables par affectation multiple, créer un tuple avec identifiant, fréquence et résultat, puis le concaténer avec un tuple contenant la date.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tuples ex02.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lestuples-ex02.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_TUPLE_EX2}{TD5_TUPLE_REX2}
+
+\subexoSamePage{Exercice 3 : Comparaison des mesures}
+{À partir de deux tuples de fréquences (\texttt{appareil\_1} et \texttt{appareil\_2}), comparer les deux tuples, créer un troisième tuple regroupant toutes les mesures, afficher les mesures de chaque appareil séparément, calculer la moyenne de chacun et indiquer lequel a la moyenne la plus élevée.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/tuples ex03.png}%
+    }
+    \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lestuples-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_TUPLE_EX3}{TD5_TUPLE_REX3}
+
+\section{Les ensembles}
+
+Cette section s'agit d'une collection non ordonnée sans doublons — opérations ensemblistes (union(), intersection(), difference()), détection des doublons et comparaison de groupes.
+
+\subexoSamePage{Exercice 1 : Patients suivis par deux services}
+{À partir des ensembles \texttt{service\_A} et \texttt{service\_B}, afficher les patients de chaque service, l'intersection, la différence (A seul et B seul), l'union, et le nombre total de patients distincts.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/lesensembles-ex01.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lesensembles-ex01.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_SET_EX1}{TD5_SET_REX1}
+
+\subexoSamePage{Exercice 2 : Détection des identifiants en double}
+{À partir de la liste \texttt{ID}, convertir en ensemble, afficher les identifiants uniques, compter les identifiants uniques, comparer la taille de la liste et de l'ensemble, et identifier les doublons avec une boucle et \texttt{count()}.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/lesensembles-ex02.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lesensembles-ex02.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_SET_EX2}{TD5_SET_REX2}
+
+\subexoSamePage{Exercice 3 : Comparaison des compétences techniques}
+{À partir de \texttt{groupe\_A} et \texttt{groupe\_B}, afficher les compétences communes, propres à A, propres à B, toutes les compétences disponibles, et vérifier si A possède toutes les compétences de B.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/lesensembles-ex03.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lesensembles-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_SET_EX3}{TD5_SET_REX3}
+
+\section{Les dictionnaires}
+
+Les dictionnaires ont une concept ou ils s'agient des paires clé-valeur et structures imbriquées (dictionnaire de patients) — accès, mise à jour, suppression, parcours (keys(), values(), items()) et filtrage.
+
+\subexoSamePage{Exercice 1 : Fiche d'un patient}
+{À partir du dictionnaire \texttt{patient}, afficher le dictionnaire complet, le nom, l'âge, le groupe sanguin, modifier le poids à 72.0, ajouter \texttt{"sexe": "M"}, supprimer \texttt{"taille"}, afficher les clés, les valeurs, et parcourir avec une boucle \texttt{for}.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/lesdictionnaires-ex01.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lesdictionnaires-ex01.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_DICT_EX1}{TD5_DICT_REX1}
+
+\subexoSamePage{Exercice 2 : Gestion des équipements biomédicaux}
+{À partir du dictionnaire \texttt{equipements}, afficher tous les équipements, l'état de \texttt{"IRM001"}, ajouter \texttt{"DEF001"} en \texttt{"Fonctionnel"}, modifier \texttt{"ECH001"} en \texttt{"En maintenance"}, supprimer \texttt{"SCN001"}, afficher les équipements fonctionnels, compter le total et compter les équipements fonctionnels.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/lesdictionnaires-ex02.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lesdictionnaires-ex02.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}    
+\end{center}
+}
+{TD5_DICT_EX2}{TD5_DICT_REX2}
+
+\subexoSamePage{Exercice 3 : Suivi des constantes vitales}
+{À partir du dictionnaire \texttt{constantes}, afficher toutes les constantes, la température, modifier la fréquence cardiaque à 82, ajouter \texttt{"pression\_arterielle"}, afficher clés et valeurs, calculer la moyenne des valeurs numériques et créer une liste des noms de constantes.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/lesdictionnaires-ex03.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lesdictionnaires-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_DICT_EX3}{TD5_DICT_REX3}
+
+\subexoSamePage{Exercice 4 : Gestion de plusieurs patients}
+{À partir du dictionnaire imbriqué \texttt{patients}, afficher tous les patients, le nom de \texttt{"P002"}, la température de \texttt{"P003"}, ajouter un 4e patient, modifier l'âge de \texttt{"P001"}, calculer la température moyenne, afficher les patients avec température $> 37.0$ et afficher le nombre total de patients.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/lesdictionnaires-ex04.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/lesdictionnaires-ex04.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_DICT_EX4}{TD5_DICT_REX4}
+
+\section{Les chaînes de caractères}
+
+Chaînes de caractères sont considérées comme nettoyage (strip(), replace()), casse (upper(), lower()), recherche/comptage, découpage (splitlines(), split()) et analyse textuelle (voyelles, mot le plus long).
+
+\subexoSamePage{Exercice 1 : Nettoyage des données}
+{À partir de \texttt{identifiant = " p001-2026 "}, afficher la chaîne initiale, supprimer les espaces au début et à la fin, convertir en majuscules, remplacer le tiret par \texttt{\_}, vérifier si elle commence par \texttt{"P001"} et contient \texttt{"2026"}, puis afficher le résultat final.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/leschainesdecaractere-ex01.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/leschainesdecaractere-ex01.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_STR_EX1}{TD5_STR_REX1}
+
+\subexoSamePage{Exercice 2 : Analyse d'un compte rendu biomédical}
+{À partir de la chaîne \texttt{rapport}, afficher le rapport complet, compter le nombre de caractères, compter les occurrences de \texttt{"ECG"}, vérifier si \texttt{"Normal"} est présent, remplacer \texttt{"Normal"} par \texttt{"À vérifier"} dans une nouvelle chaîne, et séparer en lignes avec \texttt{splitlines()}.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/leschainesdecaractere-ex02.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/leschainesdecaracters-ex02.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_STR_EX2}{TD5_STR_REX2}
+
+\subexoSamePage{Exercice 3 : Analyse d'un texte}
+{Demander une phrase relative au domaine biomédical et afficher : la phrase en majuscules, en minuscules, le nombre de caractères, le nombre de mots, le nombre de voyelles, les mots séparément et le mot le plus long.}
+{
+\begin{center}
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.6\textwidth]{./les images/tous les codes images/leschainesdecaractere-ex03.png}%
+    }
+        \hspace{0.5cm} % Space between image and text
+    \begin{minipage}[c]{0.35\textwidth}
+        voici le programme de cet exercice
+    \end{minipage}
+    \hfill
+    \vspace{0.5cm} % Vertical space between the two photos
+    \raisebox{-0.5\height}{%
+        \includegraphics[width=0.45\textwidth]{./les images/tous les terminales images/leschainesdecaractere-ex03.png}%
+    }
+    \hspace{0.5cm}
+    \begin{minipage}[c]{0.35\textwidth}
+        et celle l'exécution
+    \end{minipage}
+\end{center}
+}
+{TD5_STR_EX3}{TD5_STR_REX3}
+
+% ==================== CONCLUSION GENERALE ====================
+\chapter{Conclusion générale}
+En conclusion, l'objectif de ce travail pratique a été pleinement atteint. La réalisation successive de ces exercices progressifs a permis de consolider l'ensemble des notions clés de l'algorithmique en Python, depuis les instructions séquentielles jusqu'à la maîtrise des boucles imbriquées et des structures de données, nous préparant ainsi efficacement aux projets à venir.
+
+\end{document}
+\end{document}
