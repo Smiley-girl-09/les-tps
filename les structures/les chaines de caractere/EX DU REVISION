@@ -1,0 +1,11 @@
+for i in range(5):
+    if i == 3:
+        break
+print(i, end="")
+
+
+# exemple 2
+for num in [1,2,3,4]:
+    if num % 2 ==0:
+        continue
+print(num, end="")
