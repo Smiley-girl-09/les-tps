@@ -1,8 +1,8 @@
-PWD c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp
+PWD c:/Users/hp-local/OneDrive/Documents/GitHub/les-tps/rendre tp
 INPUT c:/texlive/2026/texmf.cnf
 INPUT c:/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/main.tex
+INPUT c:/Users/hp-local/OneDrive/Documents/GitHub/les-tps/rendre tp/main.tex
 OUTPUT main.log
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls

@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.20)  23 DEC 2026 16:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.20)  24 DEC 2026 13:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/main.tex"
-(c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/main.tex
+**"c:/Users/hp-local/OneDrive/Documents/GitHub/les-tps/rendre tp/main.tex"
+(c:/Users/hp-local/OneDrive/Documents/GitHub/les-tps/rendre tp/main.tex
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
 (c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
@@ -327,6 +327,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex01.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex01.png  used on input line 111.
 (pdftex.def)             Requested size: 204.85846pt x 38.20712pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 111--111
+[]\T1/cmr/m/n/12 FIGURE 1.1.2 : l'exe-cu-tion
+ []
+
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex02.png, id=32, 497.60907pt x 167.87718pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex02.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex02.png>
@@ -337,6 +342,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex02.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex02.png  used on input line 136.
 (pdftex.def)             Requested size: 204.85846pt x 46.48933pt.
+
+Underfull \hbox (badness 6542) in paragraph at lines 136--136
+[]\T1/cmr/m/n/12 FIGURE 1.2.2 : l'exuc-tion
+ []
+
 [6
 
 {c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex01.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex01.png>]
@@ -350,6 +360,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex03.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex03.png  used on input line 159.
 (pdftex.def)             Requested size: 204.85846pt x 74.0683pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 159--159
+[]\T1/cmr/m/n/12 FIGURE 1.3.2 : l'exe-cu-tion
+ []
+
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex04.png, id=46, 540.51938pt x 143.78719pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex04.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex04.png>
@@ -360,7 +375,12 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex04.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex04.png  used on input line 183.
 (pdftex.def)             Requested size: 204.85846pt x 19.70776pt.
- [7 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex03.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex03.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex04.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex04.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 183--183
+[]\T1/cmr/m/n/12 FIGURE 1.4.2 : l'exe-cu-tion
+ []
+
+[7 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex03.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex03.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/td00-ex04.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/td00-ex04.png>]
 Chapitre 3.
 
 Overfull \hbox (22.89035pt too wide) in paragraph at lines 192--192
@@ -426,6 +446,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex01.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex01.png  used on input line 278.
 (pdftex.def)             Requested size: 204.85846pt x 112.11316pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 278--278
+[]\T1/cmr/m/n/12 FIGURE 3.1.2 : l'exe-cu-tion
+ []
+
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex02.png, id=98, 335.00156pt x 107.65219pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex02.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex02.png>
@@ -436,6 +461,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex02.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex02.png  used on input line 302.
 (pdftex.def)             Requested size: 204.85846pt x 105.96597pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 302--302
+[]\T1/cmr/m/n/12 FIGURE 3.2.2 : l'exe-cu-tion
+ []
+
 [15
 
  <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex01.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex01.png>]
@@ -449,6 +479,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex03.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex03.png  used on input line 326.
 (pdftex.def)             Requested size: 204.85846pt x 40.22449pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 326--326
+[]\T1/cmr/m/n/12 FIGURE 3.3.2 : l'exe-cu-tion
+ []
+
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex04.png, id=107, 282.30469pt x 101.62968pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex04.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex04.png>
@@ -459,7 +494,12 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex04.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex04.png  used on input line 350.
 (pdftex.def)             Requested size: 204.85846pt x 128.987pt.
- [16 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex03.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex03.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 350--350
+[]\T1/cmr/m/n/12 FIGURE 3.4.2 : l'exe-cu-tion
+ []
+
+[16 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex02.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex03.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex03.png>]
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex05.png, id=117, 383.93437pt x 108.405pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex05.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex05.png>
@@ -470,6 +510,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex05.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex05.png  used on input line 374.
 (pdftex.def)             Requested size: 204.85846pt x 64.75815pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 374--374
+[]\T1/cmr/m/n/12 FIGURE 3.5.2 : l'exe-cu-tion
+ []
+
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex06.png, id=119, 389.20406pt x 115.18031pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex06.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex06.png>
@@ -480,7 +525,12 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex06.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex06.png  used on input line 398.
 (pdftex.def)             Requested size: 204.85846pt x 91.35133pt.
- [17 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex04.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex04.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex05.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex05.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 398--398
+[]\T1/cmr/m/n/12 FIGURE 3.6.2 : l'exe-cu-tion
+ []
+
+[17 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex04.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex04.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex05.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex05.png>]
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex07.png, id=128, 335.75438pt x 211.54031pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex07.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex07.png>
@@ -491,6 +541,11 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex07.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex07.png  used on input line 422.
 (pdftex.def)             Requested size: 204.85846pt x 92.51663pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 422--422
+[]\T1/cmr/m/n/12 FIGURE 3.7.2 : l'exe-cu-tion
+ []
+
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex08.png, id=130, 311.66437pt x 193.47281pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex08.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex08.png>
@@ -501,7 +556,12 @@ File: ./les images/tous les terminales images/tp02-ex08.png Graphic file (type p
 <use ./les images/tous les terminales images/tp02-ex08.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp02-ex08.png  used on input line 446.
 (pdftex.def)             Requested size: 204.85846pt x 75.14494pt.
- [18 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex06.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex06.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex07.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex07.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 446--446
+[]\T1/cmr/m/n/12 FIGURE 3.8.2 : l'exe-cu-tion
+ []
+
+[18 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex06.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex06.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex07.png> <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex07.png>]
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex09.png, id=140, 313.17pt x 161.10187pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex09.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex09.png>
@@ -512,7 +572,12 @@ File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex09.png>
 Package pdftex.def Info: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les terminales images/tp02-ex09.png  used on input line 470.
 (pdftex.def)             Requested size: 204.85846pt x 171.36755pt.
- [19 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex08.png> <./les images/tous les terminales images/tp02-ex08.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 470--470
+[]\T1/cmr/m/n/12 FIGURE 3.9.2 : l'exe-cu-tion
+ []
+
+[19 <c:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex08.png> <./les images/tous les terminales images/tp02-ex08.png>]
 <C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex10.png, id=147, 367.3725pt x 97.86563pt>
 File: C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex10.png Graphic file (type png)
 <use C:/Users/hp-local/OneDrive/Desktop/ENTA/s1/latex/rendre tp/les images/tous les codes images/tp02-ex10.png>
@@ -556,6 +621,11 @@ File: ./les images/tous les terminales images/tp03-ex01.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex01.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex01.png  used on input line 571.
 (pdftex.def)             Requested size: 204.85846pt x 73.1671pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 571--571
+[]\T1/cmr/m/n/12 FIGURE 4.1.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp03-ex02.png, id=170, 360.59718pt x 154.32657pt>
 File: ./les images/tous les codes images/tp03-ex02.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex02.png>
@@ -566,6 +636,11 @@ File: ./les images/tous les terminales images/tp03-ex02.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex02.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex02.png  used on input line 595.
 (pdftex.def)             Requested size: 204.85846pt x 51.93744pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 595--595
+[]\T1/cmr/m/n/12 FIGURE 4.2.2 : l'exe-cu-tion
+ []
+
 [22
 
  <./les images/tous les codes images/tp03-ex01.png> <./les images/tous les terminales images/tp03-ex01.png>]
@@ -579,6 +654,11 @@ File: ./les images/tous les terminales images/tp03-ex03.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex03.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex03.png  used on input line 619.
 (pdftex.def)             Requested size: 204.85846pt x 24.70038pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 619--619
+[]\T1/cmr/m/n/12 FIGURE 4.3.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp03-ex04.png, id=179, 320.69812pt x 148.30406pt>
 File: ./les images/tous les codes images/tp03-ex04.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex04.png>
@@ -589,7 +669,12 @@ File: ./les images/tous les terminales images/tp03-ex04.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex04.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex04.png  used on input line 643.
 (pdftex.def)             Requested size: 204.85846pt x 39.89388pt.
- [23 <./les images/tous les codes images/tp03-ex02.png> <./les images/tous les terminales images/tp03-ex02.png> <./les images/tous les codes images/tp03-ex03.png> <./les images/tous les terminales images/tp03-ex03.png> <./les images/tous les codes images/tp03-ex04.png> <./les images/tous les terminales images/tp03-ex04.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 643--643
+[]\T1/cmr/m/n/12 FIGURE 4.4.2 : l'exe-cu-tion
+ []
+
+[23 <./les images/tous les codes images/tp03-ex02.png> <./les images/tous les terminales images/tp03-ex02.png> <./les images/tous les codes images/tp03-ex03.png> <./les images/tous les terminales images/tp03-ex03.png> <./les images/tous les codes images/tp03-ex04.png> <./les images/tous les terminales images/tp03-ex04.png>]
 <./les images/tous les codes images/tp03-ex05.png, id=190, 307.1475pt x 91.09032pt>
 File: ./les images/tous les codes images/tp03-ex05.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex05.png>
@@ -600,6 +685,11 @@ File: ./les images/tous les terminales images/tp03-ex05.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex05.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex05.png  used on input line 667.
 (pdftex.def)             Requested size: 204.85846pt x 193.63889pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 667--667
+[]\T1/cmr/m/n/12 FIGURE 4.5.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp03-ex06.png, id=192, 371.13657pt x 101.62968pt>
 File: ./les images/tous les codes images/tp03-ex06.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex06.png>
@@ -610,6 +700,11 @@ File: ./les images/tous les terminales images/tp03-ex06.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex06.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex06.png  used on input line 691.
 (pdftex.def)             Requested size: 204.85846pt x 23.06395pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 691--691
+[]\T1/cmr/m/n/12 FIGURE 4.6.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp03-ex07.png, id=194, 328.97906pt x 100.87688pt>
 File: ./les images/tous les codes images/tp03-ex07.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex07.png>
@@ -620,7 +715,12 @@ File: ./les images/tous les terminales images/tp03-ex07.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex07.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex07.png  used on input line 715.
 (pdftex.def)             Requested size: 204.85846pt x 21.99461pt.
- [24 <./les images/tous les codes images/tp03-ex05.png> <./les images/tous les terminales images/tp03-ex05.png> <./les images/tous les codes images/tp03-ex06.png> <./les images/tous les terminales images/tp03-ex06.png> <./les images/tous les codes images/tp03-ex07.png> <./les images/tous les terminales images/tp03-ex07.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 715--715
+[]\T1/cmr/m/n/12 FIGURE 4.7.2 : l'exe-cu-tion
+ []
+
+[24 <./les images/tous les codes images/tp03-ex05.png> <./les images/tous les terminales images/tp03-ex05.png> <./les images/tous les codes images/tp03-ex06.png> <./les images/tous les terminales images/tp03-ex06.png> <./les images/tous les codes images/tp03-ex07.png> <./les images/tous les terminales images/tp03-ex07.png>]
 <./les images/tous les codes images/tp03-ex08.png, id=206, 581.17125pt x 132.495pt>
 File: ./les images/tous les codes images/tp03-ex08.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex08.png>
@@ -631,6 +731,11 @@ File: ./les images/tous les terminales images/tp03-ex08.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex08.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex08.png  used on input line 739.
 (pdftex.def)             Requested size: 204.85846pt x 21.83633pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 739--739
+[]\T1/cmr/m/n/12 FIGURE 4.8.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp03-ex09.png, id=208, 442.65375pt x 161.85469pt>
 File: ./les images/tous les codes images/tp03-ex09.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex09.png>
@@ -641,6 +746,11 @@ File: ./les images/tous les terminales images/tp03-ex09.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex09.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex09.png  used on input line 763.
 (pdftex.def)             Requested size: 204.85846pt x 31.37735pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 763--763
+[]\T1/cmr/m/n/12 FIGURE 4.9.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp03-ex10.png, id=210, 326.72063pt x 203.25937pt>
 File: ./les images/tous les codes images/tp03-ex10.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex10.png>
@@ -661,7 +771,7 @@ File: ./les images/tous les terminales images/tp03-ex11.png Graphic file (type p
 <use ./les images/tous les terminales images/tp03-ex11.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp03-ex11.png  used on input line 811.
 (pdftex.def)             Requested size: 204.85846pt x 278.83315pt.
- [25 <./les images/tous les codes images/tp03-ex08.png> <./les images/tous les terminales images/tp03-ex08.png> <./les images/tous les codes images/tp03-ex09.png> <./les images/tous les terminales images/tp03-ex09.png> <./les images/tous les codes images/tp03-ex10.png> <./les images/tous les terminales images/tp03-ex10.png>]
+[25 <./les images/tous les codes images/tp03-ex08.png> <./les images/tous les terminales images/tp03-ex08.png> <./les images/tous les codes images/tp03-ex09.png> <./les images/tous les terminales images/tp03-ex09.png> <./les images/tous les codes images/tp03-ex10.png> <./les images/tous les terminales images/tp03-ex10.png>]
 <./les images/tous les codes images/tp03-ex12.png, id=223, 341.77687pt x 149.8097pt>
 File: ./les images/tous les codes images/tp03-ex12.png Graphic file (type png)
 <use ./les images/tous les codes images/tp03-ex12.png>
@@ -695,6 +805,11 @@ File: ./les images/tous les terminales images/tp_lesboucles-ex01.png Graphic fil
 <use ./les images/tous les terminales images/tp_lesboucles-ex01.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp_lesboucles-ex01.png  used on input line 888.
 (pdftex.def)             Requested size: 204.85846pt x 89.25621pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 888--888
+[]\T1/cmr/m/n/12 FIGURE 5.1.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp_lesboucles-ex02.png, id=241, 265.74281pt x 91.84312pt>
 File: ./les images/tous les codes images/tp_lesboucles-ex02.png Graphic file (type png)
 <use ./les images/tous les codes images/tp_lesboucles-ex02.png>
@@ -705,6 +820,11 @@ File: ./les images/tous les terminales images/tp_lesboucles-ex02.png Graphic fil
 <use ./les images/tous les terminales images/tp_lesboucles-ex02.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp_lesboucles-ex02.png  used on input line 912.
 (pdftex.def)             Requested size: 204.85846pt x 115.80313pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 912--912
+[]\T1/cmr/m/n/12 FIGURE 5.2.2 : l'exe-cu-tion
+ []
+
 [28
 
  <./les images/tous les codes images/tp_lesboucles-ex01.png> <./les images/tous les terminales images/tp_lesboucles-ex01.png>]
@@ -718,6 +838,11 @@ File: ./les images/tous les terminales images/tp_lesboucles-ex03.png Graphic fil
 <use ./les images/tous les terminales images/tp_lesboucles-ex03.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp_lesboucles-ex03.png  used on input line 936.
 (pdftex.def)             Requested size: 204.85846pt x 21.53004pt.
+
+Underfull \hbox (badness 3098) in paragraph at lines 936--936
+[]\T1/cmr/m/n/12 FIGURE 5.3.2 : l'exe-cu-tion
+ []
+
 <./les images/tous les codes images/tp_lesboucles-ex04.png, id=250, 587.94656pt x 334.24875pt>
 File: ./les images/tous les codes images/tp_lesboucles-ex04.png Graphic file (type png)
 <use ./les images/tous les codes images/tp_lesboucles-ex04.png>
@@ -728,7 +853,12 @@ File: ./les images/tous les terminales images/tp_lesboucles-ex04.png Graphic fil
 <use ./les images/tous les terminales images/tp_lesboucles-ex04.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp_lesboucles-ex04.png  used on input line 960.
 (pdftex.def)             Requested size: 204.85846pt x 44.99078pt.
- [29 <./les images/tous les codes images/tp_lesboucles-ex02.png> <./les images/tous les terminales images/tp_lesboucles-ex02.png> <./les images/tous les codes images/tp_lesboucles-ex03.png> <./les images/tous les terminales images/tp_lesboucles-ex03.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 960--960
+[]\T1/cmr/m/n/12 FIGURE 5.4.2 : l'exe-cu-tion
+ []
+
+[29 <./les images/tous les codes images/tp_lesboucles-ex02.png> <./les images/tous les terminales images/tp_lesboucles-ex02.png> <./les images/tous les codes images/tp_lesboucles-ex03.png> <./les images/tous les terminales images/tp_lesboucles-ex03.png>]
 <./les images/tous les codes images/tp_lesboucles-ex05.png, id=259, 380.92313pt x 166.37157pt>
 File: ./les images/tous les codes images/tp_lesboucles-ex05.png Graphic file (type png)
 <use ./les images/tous les codes images/tp_lesboucles-ex05.png>
@@ -739,7 +869,12 @@ File: ./les images/tous les terminales images/tp_lesboucles-ex05.png Graphic fil
 <use ./les images/tous les terminales images/tp_lesboucles-ex05.png>
 Package pdftex.def Info: ./les images/tous les terminales images/tp_lesboucles-ex05.png  used on input line 984.
 (pdftex.def)             Requested size: 204.85846pt x 81.64017pt.
- [30 <./les images/tous les codes images/tp_lesboucles-ex04.png> <./les images/tous les terminales images/tp_lesboucles-ex04.png> <./les images/tous les codes images/tp_lesboucles-ex05.png> <./les images/tous les terminales images/tp_lesboucles-ex05.png>]
+
+Underfull \hbox (badness 3098) in paragraph at lines 984--984
+[]\T1/cmr/m/n/12 FIGURE 5.5.2 : l'exe-cu-tion
+ []
+
+[30 <./les images/tous les codes images/tp_lesboucles-ex04.png> <./les images/tous les terminales images/tp_lesboucles-ex04.png> <./les images/tous les codes images/tp_lesboucles-ex05.png> <./les images/tous les terminales images/tp_lesboucles-ex05.png>]
 Chapitre 7.
 
 Overfull \hbox (89.69765pt too wide) in paragraph at lines 995--996
@@ -751,6 +886,11 @@ File: ./les images/tous les codes images/leslistes-ex01.png Graphic file (type p
 <use ./les images/tous les codes images/leslistes-ex01.png>
 Package pdftex.def Info: ./les images/tous les codes images/leslistes-ex01.png  used on input line 1019.
 (pdftex.def)             Requested size: 273.14923pt x 144.68704pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1019--1019
+[]\T1/cmr/m/n/12 FIGURE 6.1.1.1 : le pro-
+ []
+
 <./les images/tous les terminales images/leslistes-ex01.png, id=270, 359.09157pt x 91.84312pt>
 File: ./les images/tous les terminales images/leslistes-ex01.png Graphic file (type png)
 <use ./les images/tous les terminales images/leslistes-ex01.png>
@@ -764,6 +904,11 @@ File: ./les images/tous les codes images/leslistes-ex02.png Graphic file (type p
 <use ./les images/tous les codes images/leslistes-ex02.png>
 Package pdftex.def Info: ./les images/tous les codes images/leslistes-ex02.png  used on input line 1043.
 (pdftex.def)             Requested size: 273.14923pt x 176.9033pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1043--1043
+[]\T1/cmr/m/n/12 FIGURE 6.1.2.1 : le pro-
+ []
+
 <./les images/tous les terminales images/leslistes-ex02.png, id=275, 682.04813pt x 93.34875pt>
 File: ./les images/tous les terminales images/leslistes-ex02.png Graphic file (type png)
 <use ./les images/tous les terminales images/leslistes-ex02.png>
@@ -779,6 +924,11 @@ File: ./les images/tous les codes images/leslistes-ex03.png Graphic file (type p
 <use ./les images/tous les codes images/leslistes-ex03.png>
 Package pdftex.def Info: ./les images/tous les codes images/leslistes-ex03.png  used on input line 1067.
 (pdftex.def)             Requested size: 273.14923pt x 162.33478pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1067--1067
+[]\T1/cmr/m/n/12 FIGURE 6.1.3.1 : le pro-
+ []
+
 <./les images/tous les terminales images/leslistes-ex03.png, id=277, 394.47375pt x 89.58469pt>
 File: ./les images/tous les terminales images/leslistes-ex03.png Graphic file (type png)
 <use ./les images/tous les terminales images/leslistes-ex03.png>
@@ -790,6 +940,11 @@ File: ./les images/tous les codes images/leslistes-ex04.png Graphic file (type p
 <use ./les images/tous les codes images/leslistes-ex04.png>
 Package pdftex.def Info: ./les images/tous les codes images/leslistes-ex04.png  used on input line 1091.
 (pdftex.def)             Requested size: 273.14923pt x 145.8304pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1091--1091
+[]\T1/cmr/m/n/12 FIGURE 6.1.4.1 : le pro-
+ []
+
 <./les images/tous les terminales images/leslistes-ex04.png, id=286, 629.35126pt x 93.34875pt>
 File: ./les images/tous les terminales images/leslistes-ex04.png Graphic file (type png)
 <use ./les images/tous les terminales images/leslistes-ex04.png>
@@ -800,17 +955,27 @@ File: ./les images/tous les codes images/tuples ex01.png Graphic file (type png)
 <use ./les images/tous les codes images/tuples ex01.png>
 Package pdftex.def Info: ./les images/tous les codes images/tuples ex01.png  used on input line 1119.
 (pdftex.def)             Requested size: 273.14923pt x 124.10347pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1119--1119
+[]\T1/cmr/m/n/12 FIGURE 6.2.1.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lestuples-ex01.png, id=288, 608.2725pt x 167.87718pt>
 File: ./les images/tous les terminales images/lestuples-ex01.png Graphic file (type png)
 <use ./les images/tous les terminales images/lestuples-ex01.png>
 Package pdftex.def Info: ./les images/tous les terminales images/lestuples-ex01.png  used on input line 1119.
 (pdftex.def)             Requested size: 204.85846pt x 56.53699pt.
- [33 <./les images/tous les codes images/leslistes-ex03.png> <./les images/tous les terminales images/leslistes-ex03.png> <./les images/tous les codes images/leslistes-ex04.png> <./les images/tous les terminales images/leslistes-ex04.png>]
+[33 <./les images/tous les codes images/leslistes-ex03.png> <./les images/tous les terminales images/leslistes-ex03.png> <./les images/tous les codes images/leslistes-ex04.png> <./les images/tous les terminales images/leslistes-ex04.png>]
 <./les images/tous les codes images/tuples ex02.png, id=296, 621.82312pt x 328.22626pt>
 File: ./les images/tous les codes images/tuples ex02.png Graphic file (type png)
 <use ./les images/tous les codes images/tuples ex02.png>
 Package pdftex.def Info: ./les images/tous les codes images/tuples ex02.png  used on input line 1143.
 (pdftex.def)             Requested size: 273.14923pt x 144.1796pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1143--1143
+[]\T1/cmr/m/n/12 FIGURE 6.2.2.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lestuples-ex02.png, id=297, 292.09125pt x 103.88812pt>
 File: ./les images/tous les terminales images/lestuples-ex02.png Graphic file (type png)
 <use ./les images/tous les terminales images/lestuples-ex02.png>
@@ -821,28 +986,43 @@ File: ./les images/tous les codes images/tuples ex03.png Graphic file (type png)
 <use ./les images/tous les codes images/tuples ex03.png>
 Package pdftex.def Info: ./les images/tous les codes images/tuples ex03.png  used on input line 1167.
 (pdftex.def)             Requested size: 273.14923pt x 221.93129pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1167--1167
+[]\T1/cmr/m/n/12 FIGURE 6.2.3.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lestuples-ex03.png, id=299, 373.395pt x 88.83188pt>
 File: ./les images/tous les terminales images/lestuples-ex03.png Graphic file (type png)
 <use ./les images/tous les terminales images/lestuples-ex03.png>
 Package pdftex.def Info: ./les images/tous les terminales images/lestuples-ex03.png  used on input line 1167.
 (pdftex.def)             Requested size: 204.85846pt x 48.73567pt.
- [34 <./les images/tous les codes images/tuples ex01.png> <./les images/tous les terminales images/lestuples-ex01.png> <./les images/tous les codes images/tuples ex02.png> <./les images/tous les terminales images/lestuples-ex02.png>]
+[34 <./les images/tous les codes images/tuples ex01.png> <./les images/tous les terminales images/lestuples-ex01.png> <./les images/tous les codes images/tuples ex02.png> <./les images/tous les terminales images/lestuples-ex02.png>]
 <./les images/tous les codes images/lesensembles-ex01.png, id=307, 599.99156pt x 291.33844pt>
 File: ./les images/tous les codes images/lesensembles-ex01.png Graphic file (type png)
 <use ./les images/tous les codes images/lesensembles-ex01.png>
 Package pdftex.def Info: ./les images/tous les codes images/lesensembles-ex01.png  used on input line 1195.
 (pdftex.def)             Requested size: 273.14923pt x 132.63477pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1195--1195
+[]\T1/cmr/m/n/12 FIGURE 6.3.1.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lesensembles-ex01.png, id=308, 375.65344pt x 64.74188pt>
 File: ./les images/tous les terminales images/lesensembles-ex01.png Graphic file (type png)
 <use ./les images/tous les terminales images/lesensembles-ex01.png>
 Package pdftex.def Info: ./les images/tous les terminales images/lesensembles-ex01.png  used on input line 1195.
 (pdftex.def)             Requested size: 204.85846pt x 35.30682pt.
- [35 <./les images/tous les codes images/tuples ex03.png> <./les images/tous les terminales images/lestuples-ex03.png>]
+[35 <./les images/tous les codes images/tuples ex03.png> <./les images/tous les terminales images/lestuples-ex03.png>]
 <./les images/tous les codes images/lesensembles-ex02.png, id=314, 458.46281pt x 297.36093pt>
 File: ./les images/tous les codes images/lesensembles-ex02.png Graphic file (type png)
 <use ./les images/tous les codes images/lesensembles-ex02.png>
 Package pdftex.def Info: ./les images/tous les codes images/lesensembles-ex02.png  used on input line 1219.
 (pdftex.def)             Requested size: 273.14923pt x 177.1747pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1219--1219
+[]\T1/cmr/m/n/12 FIGURE 6.3.2.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lesensembles-ex02.png, id=315, 385.44pt x 67.75313pt>
 File: ./les images/tous les terminales images/lesensembles-ex02.png Graphic file (type png)
 <use ./les images/tous les terminales images/lesensembles-ex02.png>
@@ -853,23 +1033,33 @@ File: ./les images/tous les codes images/lesensembles-ex03.png Graphic file (typ
 <use ./les images/tous les codes images/lesensembles-ex03.png>
 Package pdftex.def Info: ./les images/tous les codes images/lesensembles-ex03.png  used on input line 1243.
 (pdftex.def)             Requested size: 273.14923pt x 128.73506pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1243--1243
+[]\T1/cmr/m/n/12 FIGURE 6.3.3.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lesensembles-ex03.png, id=317, 469.755pt x 66.2475pt>
 File: ./les images/tous les terminales images/lesensembles-ex03.png Graphic file (type png)
 <use ./les images/tous les terminales images/lesensembles-ex03.png>
 Package pdftex.def Info: ./les images/tous les terminales images/lesensembles-ex03.png  used on input line 1243.
 (pdftex.def)             Requested size: 204.85846pt x 28.8902pt.
- [36 <./les images/tous les codes images/lesensembles-ex01.png> <./les images/tous les terminales images/lesensembles-ex01.png> <./les images/tous les codes images/lesensembles-ex02.png> <./les images/tous les terminales images/lesensembles-ex02.png>]
+[36 <./les images/tous les codes images/lesensembles-ex01.png> <./les images/tous les terminales images/lesensembles-ex01.png> <./les images/tous les codes images/lesensembles-ex02.png> <./les images/tous les terminales images/lesensembles-ex02.png>]
 <./les images/tous les codes images/lesdictionnaires-ex01.png, id=326, 321.45094pt x 415.5525pt>
 File: ./les images/tous les codes images/lesdictionnaires-ex01.png Graphic file (type png)
 <use ./les images/tous les codes images/lesdictionnaires-ex01.png>
 Package pdftex.def Info: ./les images/tous les codes images/lesdictionnaires-ex01.png  used on input line 1271.
 (pdftex.def)             Requested size: 273.14923pt x 353.11984pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1271--1271
+[]\T1/cmr/m/n/12 FIGURE 6.4.1.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lesdictionnaires-ex01.png, id=327, 804.00375pt x 220.57407pt>
 File: ./les images/tous les terminales images/lesdictionnaires-ex01.png Graphic file (type png)
 <use ./les images/tous les terminales images/lesdictionnaires-ex01.png>
 Package pdftex.def Info: ./les images/tous les terminales images/lesdictionnaires-ex01.png  used on input line 1271.
 (pdftex.def)             Requested size: 204.85846pt x 56.2002pt.
- [37 <./les images/tous les codes images/lesensembles-ex03.png> <./les images/tous les terminales images/lesensembles-ex03.png>]
+[37 <./les images/tous les codes images/lesensembles-ex03.png> <./les images/tous les terminales images/lesensembles-ex03.png>]
 Overfull \hbox (3.89507pt too wide) in paragraph at lines 1295--1295
 []\T1/cmr/m/n/12 À par-tir du dic-tion-naire \T1/cmtt/m/n/12 equipements\T1/cmr/m/n/12 , af-fi-cher tous les équi-pe-ments, l'état de \T1/cmtt/m/n/12 "IRM001"\T1/cmr/m/n/12 ,
  []
@@ -879,6 +1069,11 @@ File: ./les images/tous les codes images/lesdictionnaires-ex02.png Graphic file 
 <use ./les images/tous les codes images/lesdictionnaires-ex02.png>
 Package pdftex.def Info: ./les images/tous les codes images/lesdictionnaires-ex02.png  used on input line 1295.
 (pdftex.def)             Requested size: 273.14923pt x 235.2212pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1295--1295
+[]\T1/cmr/m/n/12 FIGURE 6.4.2.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lesdictionnaires-ex02.png, id=334, 685.05937pt x 102.3825pt>
 File: ./les images/tous les terminales images/lesdictionnaires-ex02.png Graphic file (type png)
 <use ./les images/tous les terminales images/lesdictionnaires-ex02.png>
@@ -890,55 +1085,90 @@ File: ./les images/tous les codes images/lesdictionnaires-ex03.png Graphic file 
 <use ./les images/tous les codes images/lesdictionnaires-ex03.png>
 Package pdftex.def Info: ./les images/tous les codes images/lesdictionnaires-ex03.png  used on input line 1319.
 (pdftex.def)             Requested size: 273.14923pt x 213.86134pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1319--1319
+[]\T1/cmr/m/n/12 FIGURE 6.4.3.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lesdictionnaires-ex03.png, id=341, 712.16063pt x 154.32657pt>
 File: ./les images/tous les terminales images/lesdictionnaires-ex03.png Graphic file (type png)
 <use ./les images/tous les terminales images/lesdictionnaires-ex03.png>
 Package pdftex.def Info: ./les images/tous les terminales images/lesdictionnaires-ex03.png  used on input line 1319.
 (pdftex.def)             Requested size: 204.85846pt x 44.39325pt.
- [39 <./les images/tous les codes images/lesdictionnaires-ex02.png> <./les images/tous les terminales images/lesdictionnaires-ex02.png> <./les images/tous les codes images/lesdictionnaires-ex03.png> <./les images/tous les terminales images/lesdictionnaires-ex03.png>]
+[39 <./les images/tous les codes images/lesdictionnaires-ex02.png> <./les images/tous les terminales images/lesdictionnaires-ex02.png> <./les images/tous les codes images/lesdictionnaires-ex03.png> <./les images/tous les terminales images/lesdictionnaires-ex03.png>]
 <./les images/tous les codes images/lesdictionnaires-ex04.png, id=349, 522.45187pt x 398.99063pt>
 File: ./les images/tous les codes images/lesdictionnaires-ex04.png Graphic file (type png)
 <use ./les images/tous les codes images/lesdictionnaires-ex04.png>
 Package pdftex.def Info: ./les images/tous les codes images/lesdictionnaires-ex04.png  used on input line 1343.
 (pdftex.def)             Requested size: 273.14923pt x 208.60262pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1343--1343
+[]\T1/cmr/m/n/12 FIGURE 6.4.4.1 : le pro-
+ []
+
 <./les images/tous les terminales images/lesdictionnaires-ex04.png, id=350, 291.33844pt x 305.64188pt>
 File: ./les images/tous les terminales images/lesdictionnaires-ex04.png Graphic file (type png)
 <use ./les images/tous les terminales images/lesdictionnaires-ex04.png>
 Package pdftex.def Info: ./les images/tous les terminales images/lesdictionnaires-ex04.png  used on input line 1343.
 (pdftex.def)             Requested size: 204.85846pt x 214.92256pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1343--1343
+[]\T1/cmr/m/n/12 FIGURE 6.4.4.2 : le pro-
+ []
+
 <./les images/tous les codes images/leschainesdecaractere-ex01.png, id=351, 476.53032pt x 331.99031pt>
 File: ./les images/tous les codes images/leschainesdecaractere-ex01.png Graphic file (type png)
 <use ./les images/tous les codes images/leschainesdecaractere-ex01.png>
 Package pdftex.def Info: ./les images/tous les codes images/leschainesdecaractere-ex01.png  used on input line 1371.
 (pdftex.def)             Requested size: 273.14923pt x 190.30531pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1371--1371
+[]\T1/cmr/m/n/12 FIGURE 6.5.1.1 : le pro-
+ []
+
 <./les images/tous les terminales images/leschainesdecaractere-ex01.png, id=352, 321.45094pt x 86.57344pt>
 File: ./les images/tous les terminales images/leschainesdecaractere-ex01.png Graphic file (type png)
 <use ./les images/tous les terminales images/leschainesdecaractere-ex01.png>
 Package pdftex.def Info: ./les images/tous les terminales images/leschainesdecaractere-ex01.png  used on input line 1371.
 (pdftex.def)             Requested size: 204.85846pt x 55.1743pt.
- [40 <./les images/tous les codes images/lesdictionnaires-ex04.png> <./les images/tous les terminales images/lesdictionnaires-ex04.png>]
+[40 <./les images/tous les codes images/lesdictionnaires-ex04.png> <./les images/tous les terminales images/lesdictionnaires-ex04.png>]
 <./les images/tous les codes images/leschainesdecaractere-ex02.png, id=358, 421.575pt x 405.01312pt>
 File: ./les images/tous les codes images/leschainesdecaractere-ex02.png Graphic file (type png)
 <use ./les images/tous les codes images/leschainesdecaractere-ex02.png>
 Package pdftex.def Info: ./les images/tous les codes images/leschainesdecaractere-ex02.png  used on input line 1395.
 (pdftex.def)             Requested size: 273.14923pt x 262.4211pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1395--1395
+[]\T1/cmr/m/n/12 FIGURE 6.5.2.1 : le pro-
+ []
+
 <./les images/tous les terminales images/leschainesdecaracters-ex02.png, id=359, 612.03656pt x 256.70906pt>
 File: ./les images/tous les terminales images/leschainesdecaracters-ex02.png Graphic file (type png)
 <use ./les images/tous les terminales images/leschainesdecaracters-ex02.png>
 Package pdftex.def Info: ./les images/tous les terminales images/leschainesdecaracters-ex02.png  used on input line 1395.
 (pdftex.def)             Requested size: 204.85846pt x 85.9246pt.
- [41 <./les images/tous les codes images/leschainesdecaractere-ex01.png> <./les images/tous les terminales images/leschainesdecaractere-ex01.png>]
+[41 <./les images/tous les codes images/leschainesdecaractere-ex01.png> <./les images/tous les terminales images/leschainesdecaractere-ex01.png>]
 <./les images/tous les codes images/leschainesdecaractere-ex03.png, id=365, 408.77719pt x 387.69844pt>
 File: ./les images/tous les codes images/leschainesdecaractere-ex03.png Graphic file (type png)
 <use ./les images/tous les codes images/leschainesdecaractere-ex03.png>
 Package pdftex.def Info: ./les images/tous les codes images/leschainesdecaractere-ex03.png  used on input line 1419.
 (pdftex.def)             Requested size: 273.14923pt x 259.07628pt.
+
+Underfull \hbox (badness 6300) in paragraph at lines 1419--1419
+[]\T1/cmr/m/n/12 FIGURE 6.5.3.1 : le pro-
+ []
+
 <./les images/tous les terminales images/leschainesdecaractere-ex03.png, id=366, 433.62pt x 114.4275pt>
 File: ./les images/tous les terminales images/leschainesdecaractere-ex03.png Graphic file (type png)
 <use ./les images/tous les terminales images/leschainesdecaractere-ex03.png>
 Package pdftex.def Info: ./les images/tous les terminales images/leschainesdecaractere-ex03.png  used on input line 1419.
 (pdftex.def)             Requested size: 204.85846pt x 54.06029pt.
- [42 <./les images/tous les codes images/leschainesdecaractere-ex02.png> <./les images/tous les terminales images/leschainesdecaracters-ex02.png>] [43 <./les images/tous les codes images/leschainesdecaractere-ex03.png> <./les images/tous les terminales images/leschainesdecaractere-ex03.png>]
+
+Underfull \hbox (badness 6300) in paragraph at lines 1419--1419
+[]\T1/cmr/m/n/12 FIGURE 6.5.3.2 : le pro-
+ []
+
+[42 <./les images/tous les codes images/leschainesdecaractere-ex02.png> <./les images/tous les terminales images/leschainesdecaracters-ex02.png>] [43 <./les images/tous les codes images/leschainesdecaractere-ex03.png> <./les images/tous les terminales images/leschainesdecaractere-ex03.png>]
 Chapitre 8.
 [44
 
@@ -950,14 +1180,14 @@ L3 programming layer <2026-09-09>
  ) 
 Here is how much of TeX's memory you used:
  7106 strings out of 466968
- 162573 string characters out of 5407724
+ 162582 string characters out of 5407724
  532523 words of memory out of 5000000
  36484 multiletter control sequences out of 15000+600000
  640713 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 57i,6n,65p,669b,385s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,6n,65p,672b,385s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb>
-Output written on main.pdf (45 pages, 1972504 bytes).
+Output written on main.pdf (45 pages, 1973366 bytes).
 PDF statistics:
  447 PDF objects out of 1000 (max. 8388607)
  149 compressed objects within 2 object streams
