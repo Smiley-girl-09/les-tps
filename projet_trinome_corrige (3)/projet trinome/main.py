@@ -1,6 +1,5 @@
-from data import *
-from management import *
-from display import *
+import management  # pyright: ignore[reportMissingModuleSource]
+from display import display_max_price, display_packages, display_top_destination  # pyright: ignore[reportMissingModuleSource]
 
 def display_menu():
     print("=============== SEJOUR MANAGEMENT MENU ===============")
@@ -33,21 +32,21 @@ while True:
                 "available_places": available_places,
                 "season": season,
             }
-            add_package(LV)
+            management.add_package(LV)
         case "2":
             package_id = input("Enter Package ID of the package to delete: ")
-            delete_package(package_id)
+            management.delete_package(package_id)
         case "3":
             package_id = input("Enter Package ID of the package to search: ")
-            search_package(package_id)
+            management.search_package(package_id)
         case "4":
-            display_max_price()
+            management.display_max_price()
         case "5":
-            display_packages()
+            management.display_packages()
         case "6":
             package_id = input("Enter Package ID of the package to update: ")
             quantity = int(input("Enter the quantity to add (negative to remove): "))
-            update_places(package_id, quantity)
+            management.update_places(package_id, quantity)
         case "7":
             display_top_destination()
         case "0":

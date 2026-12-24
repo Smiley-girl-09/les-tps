@@ -30,6 +30,27 @@ def delete_package(s):
     else:
         print("Package n'existe pas dans la liste")
 
+def search_package(package_id):
+    for p in packages:
+        if p["package_id"] == package_id:
+            print("Package trouvé :", p)
+            return
+    print("Package introuvable.")
+
+def display_max_price():
+    if not packages:
+        print("Aucun package enregistré.")
+        return
+    max_pkg = max(packages, key=lambda p: p["price"])
+    print("Package au prix maximum :", max_pkg)
+
+def display_packages():
+    if not packages:
+        print("La liste des packages est vide.")
+        return
+    for p in packages:
+        print(p)
+
 def update_places(package_id, quantity):
     global packages
     ts = existe(package_id)
@@ -44,3 +65,8 @@ def update_places(package_id, quantity):
                     print("La quantite demandee est invalide")
     else:
         print("Package n'existe pas dans la liste")
+
+def display_top_destination():
+    if not packages:
+        print("Aucun package disponible.")
+        return
