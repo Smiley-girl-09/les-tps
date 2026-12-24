@@ -1,0 +1,16 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Remerciements}{1}{}%
+\contentsline {chapter}{\numberline {1}Introduction}{3}{}%
+\contentsline {chapter}{\numberline {2}Architecture du projet Travel Agency Package Management System}{4}{}%
+\contentsline {section}{\numberline {2.1}Module de gestion des données (Data.py)}{5}{}%
+\contentsline {section}{\numberline {2.2}Module de gestion (Management.py)}{6}{}%
+\contentsline {section}{\numberline {2.3}Module d'affichage (Display.py)}{8}{}%
+\contentsline {section}{\numberline {2.4}Point d'entrée principal (Main.py)}{10}{}%
+\contentsline {chapter}{\numberline {3}Tests et résultats d'exécution}{11}{}%
+\contentsline {section}{\numberline {3.1}Les choix 0, 1 et 2}{11}{}%
+\contentsline {section}{\numberline {3.2}Les choix 3 et 4}{13}{}%
+\contentsline {section}{\numberline {3.3}Le choix 5}{14}{}%
+\contentsline {section}{\numberline {3.4}Le choix 6 : avec et sans exécution préalable du choix 5}{15}{}%
+\contentsline {section}{\numberline {3.5}Le choix 7}{17}{}%
+\contentsline {chapter}{\numberline {4}Conclusion générale}{18}{}%
+\contentsline {section}{\numberline {4.1}Conclusion du projet « Travel Agency Package Management System »}{18}{}%

@@ -1,0 +1,179 @@
+\documentclass[a4paper,12pt]{report}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{float}
+
+\geometry{margin=1.8cm}
+
+\definecolor{coverBlue}{HTML}{1E6BB8}
+\definecolor{headingDark}{HTML}{1F2937}
+
+\makeatletter
+\renewcommand{\@makechapterhead}[1]{%
+  \vspace*{15\p@}%
+  {\parindent \z@ \raggedright \normalfont
+    \ifnum \c@secnumdepth >\m@ne
+      \huge\bfseries\color{headingDark} \@chapapp\space \thechapter
+      \par\nobreak
+      \vskip 14\p@
+    \fi
+    \interlinepenalty\@M
+    \Huge \bfseries\color{headingDark} #1\par\nobreak
+    \vskip 18\p@
+  }}
+
+\renewcommand{\@makeschapterhead}[1]{%
+  \vspace*{15\p@}%
+  {\parindent \z@ \raggedright
+    \normalfont
+    \interlinepenalty\@M
+    \Huge \bfseries\color{headingDark} #1\par\nobreak
+    \vskip 18\p@
+  }}
+\makeatother
+
+\newcommand{\captureBlock}[3]{%
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.96\textwidth,height=0.58\textheight,keepaspectratio]{PICS FOR PROJET TRI/#1}
+    \caption{#2}
+    \label{#3}
+  \end{figure}
+}
+
+\begin{document}
+\input{pagedegarde.tex}
+\newpage
+
+\input{remerciements.tex}
+\newpage
+
+\tableofcontents
+\newpage
+
+\input{introduction.tex}
+\newpage
+
+\chapter{Architecture du projet Travel Agency Package Management System}
+
+Cette partie présente l'organisation générale du programme et le rôle des différents modules qui le composent. La séparation du code en plusieurs fichiers permet de mieux organiser les fonctionnalités et de faciliter leur développement ainsi que leur vérification.
+
+\clearpage
+\section{Module de gestion des données (Data.py)}
+
+Le module \texttt{Data.py} constitue la base de données initiale de notre programme. Il contient une liste appelée \texttt{packages}, dans laquelle sont enregistrées les différentes offres de voyages proposées par l'agence.
+
+Cette liste est organisée sous forme de dictionnaires. Chaque dictionnaire représente un séjour et contient six informations essentielles :
+\begin{itemize}
+    \item \texttt{package\_id} : l'identifiant du séjour ;
+    \item \texttt{destination} : la ville et le pays de destination ;
+    \item \texttt{duration} : la durée du séjour ;
+    \item \texttt{price} : le prix de l'offre ;
+    \item \texttt{available\_places} : le nombre de places disponibles ;
+    \item \texttt{season} : la saison correspondant au séjour.
+\end{itemize}
+
+Au démarrage du programme, la liste contient cinq offres initiales correspondant à différentes destinations : Paris, Tokyo, Marrakech, Berlin et Barcelone.
+
+Cette organisation permet de regrouper les informations de chaque séjour dans une structure claire et facilite leur accès et leur manipulation par les autres modules du programme, notamment lors des opérations d'ajout, de suppression, de recherche et de modification.
+
+\captureBlock{DATA}{Extrait du code du module Data.py}{fig:data}
+
+\clearpage
+\section{Module de gestion (Management.py)}
+
+Le module \texttt{Management.py} regroupe les principales opérations permettant de gérer les séjours enregistrés dans la liste des offres. Il assure notamment la vérification de l'existence des séjours, leur ajout, leur suppression ainsi que la modification du nombre de places disponibles.
+
+Ce module contient quatre fonctions principales :
+\begin{itemize}
+    \item \texttt{existe(s)} : vérifie si un séjour existe dans la liste en comparant l'identifiant fourni avec ceux des séjours enregistrés. La fonction retourne \texttt{True} si l'identifiant est trouvé et \texttt{False} dans le cas contraire. Elle est utilisée par les autres fonctions avant d'effectuer une opération.
+    \item \texttt{add\_package(LV)} : permet d'ajouter un nouveau séjour à la liste. Avant l'ajout, le programme vérifie que l'identifiant n'existe pas déjà et que le nombre de places disponibles est strictement positif. Si ces conditions sont respectées, le séjour est ajouté à la liste. Dans le cas contraire, un message indique la raison du refus.
+    \item \texttt{delete\_package(s)} : permet de supprimer un séjour à partir de son identifiant. Si celui-ci existe, la fonction recherche sa position puis utilise la méthode \texttt{pop()} pour le supprimer. Sinon, un message indique que le séjour n'existe pas dans la liste.
+    \item \texttt{update\_places(package\_id, quantity)} : permet de modifier le nombre de places disponibles pour un séjour donné. Le programme calcule le nouveau nombre de places en ajoutant la quantité saisie à la valeur initiale. La modification est acceptée uniquement si le résultat est supérieur ou égal à zéro. Une quantité positive ajoute des places, tandis qu'une quantité négative en retire.
+\end{itemize}
+
+Ainsi, ce module assure la gestion des opérations essentielles sur les séjours tout en intégrant des vérifications destinées à préserver la cohérence des données enregistrées.
+
+\captureBlock{MANAGEMENT}{Extrait du code du module Management.py}{fig:management}
+
+\clearpage
+\section{Module d'affichage (Display.py)}
+
+Le module \texttt{Display.py} regroupe les fonctionnalités liées à la recherche et à l'affichage des informations concernant les séjours enregistrés dans la liste des offres.
+
+Il contient quatre fonctions principales :
+\begin{itemize}
+    \item \texttt{search\_package(package\_id)} : recherche un séjour à partir de son identifiant. Si celui-ci existe, le programme affiche ses informations : destination, durée, prix, nombre de places disponibles et saison. Dans le cas contraire, un message indique que le séjour n'existe pas dans la liste.
+    \item \texttt{display\_max\_price()} : identifie et affiche le séjour ayant le prix le plus élevé. Le programme vérifie d'abord si la liste est vide, puis compare les prix des séjours enregistrés afin de déterminer l'offre la plus coûteuse.
+    \item \texttt{display\_packages()} : affiche l'ensemble des séjours enregistrés. Le programme parcourt la liste et affiche les informations de chaque offre, en séparant les résultats pour faciliter leur lecture. Si la liste est vide, un message approprié est affiché.
+    \item \texttt{display\_top\_destination()} : détermine les destinations les plus proposées. Pour cela, le programme compte le nombre d'occurrences de chaque destination à l'aide d'un dictionnaire, puis identifie le nombre maximal de propositions. Il affiche ensuite toutes les destinations correspondant à ce maximum.
+\end{itemize}
+
+Ce module facilite ainsi la consultation des offres et permet d'obtenir rapidement les informations recherchées grâce à des fonctions distinctes et complémentaires.
+
+\captureBlock{DISPLAY}{Extrait du code du module Display.py}{fig:display}
+
+\clearpage
+\section{Point d'entrée principal (Main.py)}
+
+Le fichier \texttt{Main.py} représente le point d'entrée du programme. Il assure la communication entre les différents modules en important les éléments nécessaires depuis \texttt{Data.py}, \texttt{Management.py} et \texttt{Display.py}.
+
+Au démarrage, le programme affiche un menu principal à l'aide de la fonction \texttt{display\_menu()}. Ce menu propose sept fonctionnalités : ajouter une nouvelle offre, supprimer un séjour, rechercher un séjour par son identifiant, afficher le séjour le plus cher, consulter l'ensemble des offres, modifier le nombre de places disponibles et afficher la destination la plus proposée.
+
+L'interaction avec l'utilisateur est assurée par une boucle \texttt{while True}, qui permet de maintenir le menu actif jusqu'à ce que l'utilisateur choisisse l'option 0 pour quitter le programme. Le choix effectué est ensuite traité à l'aide de la structure conditionnelle \texttt{match-case}. Selon l'option sélectionnée, le programme demande les informations nécessaires et fait appel à la fonction correspondante du module de gestion ou d'affichage.
+
+Ainsi, ce module joue un rôle central dans l'organisation du programme, puisqu'il regroupe les différentes fonctionnalités et facilite leur utilisation à travers une interface textuelle simple.
+
+\captureBlock{MAIN}{Extrait du code du module Main.py}{fig:main}
+
+\clearpage
+\chapter{Tests et résultats d'exécution}
+
+Afin de vérifier le bon fonctionnement du programme, nous avons effectué plusieurs tests correspondant aux différentes fonctionnalités proposées dans le menu principal. Ces essais permettent d'observer le comportement du système lors de l'ajout, de la suppression, de la recherche et de la modification des séjours.
+
+\section{Les choix 0, 1 et 2}
+
+Cette première série de tests permet de vérifier l'affichage du menu principal, l'ajout d'un nouveau séjour et sa suppression. Le menu apparaît automatiquement au lancement du programme. Nous avons ensuite utilisé le choix 1 pour ajouter un séjour en renseignant les informations demandées, puis le choix 2 pour supprimer un séjour à partir de son identifiant. Le choix 0 permet de quitter le programme.
+
+\captureBlock{RESULT_0_1_2}{Résultats d'exécution illustrant les choix 0, 1 et 2}{fig:res012}
+
+\clearpage
+\section{Les choix 3 et 4}
+
+Cette étape permet de tester la recherche d'un séjour à partir de son identifiant ainsi que l'affichage du séjour le plus coûteux. La recherche permet de vérifier le comportement du programme lorsqu'un identifiant existe ou lorsqu'il est introuvable. Le choix 4 affiche ensuite les informations du séjour dont le prix est le plus élevé.
+
+\captureBlock{RESULT_3_4}{Résultats d'exécution des choix 3 et 4}{fig:res34}
+
+\clearpage
+\section{Le choix 5}
+
+Dans cette étape, nous avons testé la fonctionnalité permettant d'afficher l'ensemble des séjours enregistrés dans le programme. Après avoir sélectionné le choix 5, le programme parcourt la liste et affiche les informations de chaque offre. Si la liste est vide, un message adapté est affiché.
+
+\captureBlock{RESULT_5}{Résultats d'exécution du choix 5}{fig:res5}
+
+\clearpage
+\section{Le choix 6 : avec et sans exécution préalable du choix 5}
+
+Cette partie est consacrée à la vérification de la fonctionnalité permettant de modifier le nombre de places disponibles pour un séjour. Le choix 6 demande l'identifiant du séjour concerné ainsi que la quantité à ajouter ou à retirer. Une quantité négative permet de retirer des places, tandis qu'une quantité positive permet d'en ajouter. Le programme refuse toute modification qui conduirait à un nombre de places négatif.
+
+Les deux captures présentent les essais réalisés dans différentes conditions et permettent d'observer les messages affichés par le programme lors de la modification.
+
+\captureBlock{RESULT_6_FIRST}{Résultats d'exécution du choix 6 : premier essai}{fig:res6a}
+\captureBlock{RESULT_6_SECOND}{Résultats d'exécution du choix 6 : second essai}{fig:res6b}
+
+\clearpage
+\section{Le choix 7}
+
+Pour cette dernière fonctionnalité, nous avons testé l'affichage de la destination la plus proposée parmi les séjours enregistrés. Le programme compte les occurrences de chaque destination et affiche celle(s) qui atteint le nombre maximal. En cas d'égalité, plusieurs destinations peuvent donc être affichées. La capture présente également le retour au menu principal après l'exécution de cette opération.
+
+\captureBlock{RESULT_7}{Résultats d'exécution du choix 7}{fig:res7}
+
+\clearpage
+\input{conclusion.tex}
+
+\end{document}
